@@ -1,0 +1,2 @@
+Welcome to the project8-guess-The-Word-From-clues wiki!
+IPAD app - made all constraint and views using code, two levels, works on portait and landscape. As the words are guessed properly they are removed from the list.
